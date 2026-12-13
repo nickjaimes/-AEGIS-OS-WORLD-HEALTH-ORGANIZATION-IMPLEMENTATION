@@ -719,3 +719,9 @@ Powered by DEEPSEEK AI RESEARCH TECHNOLOGY
 🏥 FROM HEALTH CRISES TO HEALTH SECURITY - AEGIS OS TRANSFORMS GLOBAL HEALTH! 🌍
 
 This implementation positions WHO to lead humanity toward a future where health emergencies are prevented, healthcare is universal, and health equity is achieved for all people everywhere.
+
+## Index
+
+This repository is a single-document package — its complete document is this `README.md` itself, read top to bottom.
+
+*Companion file: `LICENSE`.*
